@@ -1,0 +1,170 @@
+:root {
+  --bg: #0b0f18;
+  --card: #131a26;
+  --card-hover: #1a2333;
+  --text-main: #f1f5f9;
+  --text-muted: #a8b3c5;
+  --accent: #5ea4ff;
+  --accent-soft: rgba(94, 164, 255, 0.15);
+  --radius: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text-main);
+}
+
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.header-text p {
+  margin: 2px 0 0 0;
+  color: var(--text-muted);
+}
+
+/* INTRO */
+.intro {
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.callout {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+/* CARD */
+.card {
+  background: var(--card);
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,0.07);
+  box-shadow: 0 4px 22px rgba(0,0,0,0.25);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.list li {
+  margin-bottom: 6px;
+}
+
+.small {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* GRID OBJETIVES */
+.grid-objectives {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.obj-block {
+  background: rgba(255,255,255,0.03);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+
+.obj-block h3 {
+  margin-top: 0;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+/* STEPS */
+.steps li {
+  margin-bottom: 12px;
+}
+
+/* TIMELINE DOTS */
+.timeline li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.timeline li + li::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: -14px;
+  width: 3px;
+  height: 18px;
+  background: rgba(148,163,184,0.6);
+}
+
+/* CHECKLIST */
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* IMAGE */
+.image-wrapper img {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+.caption {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 40px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-muted);
+}
